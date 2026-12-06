@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ 
+<reports>
+  <report id="1" type="LOST" status="OPEN">
+    <title>Portefeuille noir</title>
+    <category>Accessoires</category>
+    <description>Portefeuille en cuir noir contenant des cartes. Perdu pendant une séance de révision.</description>
+    <location>Bibliothèque universitaire</location>
+    <incidentDate>2026-11-28</incidentDate>
+    <reporter>
+      <name>Étudiant démo 1</name>
+      <email>etudiant1@example.com</email>
+      <phone>+216 20 000 001</phone>
+    </reporter>
+  </report>
+  <report id="2" type="FOUND" status="OPEN">
+    <title>Portefeuille noir trouvé</title>
+    <category>Accessoires</category>
+    <description>Portefeuille noir en cuir trouvé sur une table près de la bibliothèque.</description>
+    <location>Près de la bibliothèque universitaire</location>
+    <incidentDate>2026-11-29</incidentDate>
+    <reporter>
+      <name>Étudiant démo 2</name>
+      <email>etudiant2@example.com</email>
+    </reporter>
+  </report>
+  <report id="3" type="LOST" status="OPEN">
+    <title>Clés avec porte-clés bleu</title>
+    <category>Clés</category>
+    <description>Trousseau de trois clés avec un porte-clés bleu en forme de poisson.</description>
+    <location>Bâtiment B, salle B12</location>
+    <incidentDate>2026-11-25</incidentDate>
+    <reporter>
+      <name>Étudiant démo 3</name>
+      <email>etudiant3@example.com</email>
+      <phone>+216 20 000 003</phone>
+    </reporter>
+  </report>
+  <report id="4" type="FOUND" status="OPEN">
+    <title>Trousseau de clés porte-clés bleu</title>
+    <category>Clés</category>
+    <description>Trousseau de clés avec porte-clés bleu retrouvé dans un couloir.</description>
+    <location>Bâtiment B</location>
+    <incidentDate>2026-11-26</incidentDate>
+    <reporter>
+      <name>Agent démo 1</name>
+      <email>agent1@example.com</email>
+    </reporter>
+  </report>
+  <report id="5" type="LOST" status="OPEN">
+    <title>Ordinateur portable gris</title>
+    <category>Électronique</category>
+    <description>Ordinateur portable gris avec autocollants, rangé dans une housse noire.</description>
+    <location>Amphithéâtre A</location>
+    <incidentDate>2026-11-30</incidentDate>
+    <reporter>
+      <name>Étudiant démo 4</name>
+      <email>etudiant4@example.com</email>
+      <phone>+216 20 000 004</phone>
+    </reporter>
+  </report>
+  <report id="6" type="FOUND" status="OPEN">
+    <title>Ordinateur portable gris trouvé</title>
+    <category>Électronique</category>
+    <description>Ordinateur portable gris avec autocollants oublié sur un siège après le cours.</description>
+    <location>Amphithéâtre A</location>
+    <incidentDate>2026-12-01</incidentDate>
+    <reporter>
+      <name>Étudiant démo 5</name>
+      <email>etudiant5@example.com</email>
+    </reporter>
+  </report>
+  <report id="7" type="LOST" status="MATCHED">
+    <title>Carte d'étudiant</title>
+    <category>Documents</category>
+    <description>Carte d'étudiant perdue lors du déjeuner.</description>
+    <location>Cafétéria</location>
+    <incidentDate>2026-11-27</incidentDate>
+    <reporter>
+      <name>Étudiant démo 6</name>
+      <email>etudiant6@example.com</email>
+    </reporter>
+  </report>
+  <report id="8" type="FOUND" status="MATCHED">
+    <title>Carte d'étudiant trouvée</title>
+    <category>Documents</category>
+    <description>Carte d'étudiant trouvée sur un plateau à la cafétéria.</description>
+    <location>Cafétéria</location>
+    <incidentDate>2026-11-27</incidentDate>
+    <reporter>
+      <name>Agent démo 2</name>
+      <email>agent2@example.com</email>
+    </reporter>
+  </report>
+  <report id="9" type="LOST" status="OPEN">
+    <title>Veste noire</title>
+    <category>Vêtements</category>
+    <description>Veste noire à capuche, taille M, laissée dans les vestiaires.</description>
+    <location>Salle de sport</location>
+    <incidentDate>2026-11-22</incidentDate>
+    <reporter>
+      <name>Étudiant démo 7</name>
+      <email>etudiant7@example.com</email>
+    </reporter>
+  </report>
+  <report id="10" type="FOUND" status="OPEN">
+    <title>Parapluie rouge</title>
+    <category>Autre</category>
+    <description>Grand parapluie rouge pliant trouvé près de la porte d'entrée.</description>
+    <location>Hall d'entrée</location>
+    <incidentDate>2026-11-29</incidentDate>
+    <reporter>
+      <name>Agent démo 3</name>
+      <email>agent3@example.com</email>
+    </reporter>
+  </report>
+  <report id="11" type="LOST" status="OPEN">
+    <title>Casque audio blanc</title>
+    <category>Électronique</category>
+    <description>Casque audio sans fil blanc dans un étui gris.</description>
+    <location>Bibliothèque universitaire</location>
+    <incidentDate>2026-11-30</incidentDate>
+    <reporter>
+      <name>Étudiant démo 8</name>
+      <email>etudiant8@example.com</email>
+      <phone>+216 20 000 008</phone>
+    </reporter>
+  </report>
+  <report id="12" type="FOUND" status="OPEN">
+    <title>Casque audio blanc trouvé</title>
+    <category>Électronique</category>
+    <description>Casque audio blanc sans fil trouvé sur un bureau de travail.</description>
+    <location>Bibliothèque, 2e étage</location>
+    <incidentDate>2026-12-01</incidentDate>
+    <reporter>
+      <name>Agent démo 4</name>
+      <email>agent4@example.com</email>
+    </reporter>
+  </report>
+  <report id="13" type="LOST" status="OPEN">
+    <title>Calculatrice scientifique</title>
+    <category>Livres et fournitures</category>
+    <description>Calculatrice scientifique noire avec le nom gravé au dos.</description>
+    <location>Salle C204</location>
+    <incidentDate>2026-11-26</incidentDate>
+    <reporter>
+      <name>Étudiant démo 9</name>
+      <email>etudiant9@example.com</email>
+    </reporter>
+  </report>
+  <report id="14" type="FOUND" status="RESOLVED">
+    <title>Sac à dos bleu marine</title>
+    <category>Sacs</category>
+    <description>Sac à dos bleu marine contenant des cahiers, retrouvé sur le parking.</description>
+    <location>Parking</location>
+    <incidentDate>2026-11-24</incidentDate>
+    <reporter>
+      <name>Agent démo 5</name>
+      <email>agent5@example.com</email>
+    </reporter>
+  </report>
+  <report id="15" type="LOST" status="RESOLVED">
+    <title>Sac à dos bleu</title>
+    <category>Sacs</category>
+    <description>Sac à dos bleu marine avec des cahiers, oublié près du parking.</description>
+    <location>Parking</location>
+    <incidentDate>2026-11-23</incidentDate>
+    <reporter>
+      <name>Étudiant démo 10</name>
+      <email>etudiant10@example.com</email>
+    </reporter>
+  </report>
+</reports>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UniFind — Objets perdus et trouvés</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Navigation principale">
+      <a class="brand" href="#/dashboard">
+        <img src="assets/logo.svg" alt="" width="34" height="34">
+        <span>Uni<b>Find</b></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#/dashboard" data-route="dashboard"><span data-icon="home"></span>Tableau de bord</a>
+        <a href="#/browse" data-route="browse,report,edit"><span data-icon="search"></span>Parcourir les annonces</a>
+        <a href="#/create/lost" data-route="create-lost"><span data-icon="plus"></span>Déclarer un objet perdu</a>
+        <a href="#/create/found" data-route="create-found"><span data-icon="check"></span>Signaler un objet trouvé</a>
+        <a href="#/matches" data-route="matches"><span data-icon="zap"></span>Correspondances</a>
+        <a href="#/xml" data-route="xml"><span data-icon="code"></span>Outils XML</a>
+        <a href="#/about" data-route="about"><span data-icon="info"></span>À propos</a>
+      </nav>
+      <div class="sidebar-foot">
+        <div class="soap-pill" id="soapPill" title="État du service SOAP de correspondance">
+          <span class="dot"></span><span id="soapPillText">Service SOAP : vérification…</span>
+        </div>
+      </div>
+    </aside>
+    <div class="scrim" id="scrim"></div>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Ouvrir le menu" data-icon="menu"></button>
+        <div class="topbar-title" id="pageTitle">UniFind</div>
+        <a class="btn btn-primary btn-sm" href="#/create/lost"><span data-icon="plus" data-size="16"></span>Nouvelle annonce</a>
+      </header>
+      <main id="view" class="view" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <script src="js/ui.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/reports.js"></script>
+  <script src="js/matching.js"></script>
+  <script src="js/xmltools.js"></script>
+  <script src="js/about.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
